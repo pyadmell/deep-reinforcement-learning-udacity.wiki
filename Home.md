@@ -55,3 +55,7 @@ Welcome to the deep-reinforcement-learning-udacity wiki!
 ## Multi Agent
 
 [Multi Agent Actor Critic for Mixed Cooperative Competitive environments](https://papers.nips.cc/paper/7217-multi-agent-actor-critic-for-mixed-cooperative-competitive-environments.pdf)
+
+## Benchmarking and Comparisons
+
+[Benchmarking Deep Reinforcement Learning for Continuous Control](https://arxiv.org/pdf/1604.06778.pdf)
