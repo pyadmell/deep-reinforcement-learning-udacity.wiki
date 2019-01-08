@@ -1,5 +1,9 @@
 Welcome to the deep-reinforcement-learning-udacity wiki!
 
+## Deep-RL Tools
+
+[PyTorch vs TensorFlow — spotting the difference](https://towardsdatascience.com/pytorch-vs-tensorflow-spotting-the-difference-25c75777377b)
+
 ## CNN
 
 [ConvNets](http://cs231n.github.io/convolutional-networks/#conv)
@@ -17,6 +21,8 @@ Welcome to the deep-reinforcement-learning-udacity wiki!
 [D4PG: Distributed Distributional Deterministic Policy Gradients](https://openreview.net/pdf?id=SyZipzbCb)
 
 [DQN-NAF: Continuous Deep Q-Learning with Model-based Acceleration](https://arxiv.org/pdf/1603.00748.pdf)
+
+[Deep Reinforcement Learning with Double Q-learning](https://arxiv.org/pdf/1511.06581.pdf)
 
 ### Issues and Solutions:
 
@@ -39,6 +45,8 @@ Welcome to the deep-reinforcement-learning-udacity wiki!
 [Noisy Networks for Exploration](https://arxiv.org/pdf/1706.10295.pdf)
 
 [Rainbow: Combining Improvements in Deep Reinforcement Learning](https://arxiv.org/pdf/1710.02298.pdf)
+
+[Dynamic Frame skip Deep Q Network](https://arxiv.org/pdf/1605.05365.pdf)
 
 ## Policy Gradient
 
