@@ -67,3 +67,19 @@ Welcome to the deep-reinforcement-learning-udacity wiki!
 ## Benchmarking and Comparisons
 
 [Benchmarking Deep Reinforcement Learning for Continuous Control](https://arxiv.org/pdf/1604.06778.pdf)
+
+## Further studies
+
+- [A (Long) Peek into Reinforcement Learning](https://lilianweng.github.io/lil-log/2018/02/19/a-long-peek-into-reinforcement-learning.html) briefly go over the field of Reinforcement Learning (RL), from fundamental concepts to classic algorithms [WARNING] This is a long read.
+- [Policy Gradient Algorithms](https://lilianweng.github.io/lil-log/2018/04/08/policy-gradient-algorithms.html) looks deep into policy gradient, why it works, and many new policy gradient algorithms proposed in recent years: vanilla policy gradient, actor-critic, off-policy actor-critic, A3C, A2C, DPG, DDPG, D4PG, MADDPG, TRPO, PPO, ACER, ACTKR, and Soft AC.
+- Experience Sampling
+    - [Prioritised Experience Replay](https://arxiv.org/abs/1511.05952)
+    - [Hindsight Experience Replay](https://arxiv.org/abs/1707.01495) OpenAI Blog covering [HER](https://blog.openai.com/ingredients-for-robotics-research/)
+
+- Hyperparameter Search: There're mainly 2-3 most popular methods of doing hyperparameter search:
+    - Random search: It's still sometime considered the king in hyperparameter search despite the performance of other methods. Knowing the minimum and maximum range for some parameter due to prior knowledge is always helpful in narrowing the range.
+    - Hyperband: It's a bandit-based approach and I'd recommend reading this co-author's [blog](https://people.eecs.berkeley.edu/~kjamieson/hyperband.html)
+    - Bayesian Optimisation Techniques: These are mostly covered in the above blog but are also available through frameworks (some also have HyperBand) like [Hyperopt](https://github.com/hyperopt/hyperopt) and [Ray-Tune](https://ray.readthedocs.io/en/latest/tune.html).
+    - Also, [wiki](https://en.wikipedia.org/wiki/Hyperparameter_optimization) page for more types of optimization.
+
+
