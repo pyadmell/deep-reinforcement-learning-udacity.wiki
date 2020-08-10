@@ -82,4 +82,6 @@ Welcome to the deep-reinforcement-learning-udacity wiki!
     - Bayesian Optimisation Techniques: These are mostly covered in the above blog but are also available through frameworks (some also have HyperBand) like [Hyperopt](https://github.com/hyperopt/hyperopt) and [Ray-Tune](https://ray.readthedocs.io/en/latest/tune.html).
     - Also, [wiki](https://en.wikipedia.org/wiki/Hyperparameter_optimization) page for more types of optimization.
 
+- [AI 4 ALL](http://montreal.ai/ai4all.pdf)
+
 
